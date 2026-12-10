@@ -39,7 +39,7 @@ Bun.serve({
       return new Response("Bad Request", { status: 400 });
     }
 
-    const requestedPath = resolve(distDir, "." + pathname);
+    const requestedPath = pathname === "/" ? join(distDir, "index.html") : resolve(distDir, "." + pathname);
     if (requestedPath.startsWith(distDir + "/") || requestedPath === distDir) {
       const file = Bun.file(requestedPath);
       if (await file.exists()) {
