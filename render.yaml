@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     branch: main
-    buildCommand: bun install --frozen-lockfile && bun run build
+    buildCommand: bun install && bun run build
     startCommand: bun run start
     healthCheckPath: /health
     autoDeploy: true
