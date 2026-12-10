@@ -6,8 +6,7 @@
   "scripts": {
     "dev": "bunx vite",
     "build": "bunx vite build",
-    "preview": "bunx vite preview",
-    "start": "bun run server.js"
+    "preview": "bunx vite preview"
   },
   "dependencies": {
     "axios": "^1.21.1",
